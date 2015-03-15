@@ -9,7 +9,7 @@ Other Goals;
   * Add support for more formats, such as Elite Force MDR and [IQM](http://sauerbraten.org/iqm/).
 
 ## Changes ##
-_See [Changes](Changes.md) for details._
+_See [[Changes]] for details._
   * Improved MD3 player model support.
     * Animations are no longer hardcoded, now players can be created for Quake III: Team Arena, Smokin' Guns, Turtle Arena, and other games which use different animations than Quake III Arena.
     * Unknown tags are now saved to all models instead of ignored.
